@@ -1,0 +1,6 @@
+{
+  "name": "FoodWise — Smart Food Management",
+  "description": "Track Freshness. Reduce Waste. Save Food. Manage pantry inventory, monitor expiry dates automatically, discover ingredient-based recipes, and track waste reduction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
